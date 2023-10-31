@@ -1,5 +1,6 @@
 
-<img width="909" alt="SCHEMA" src="https://github.com/Mirabordem/InsideOut/assets/130639536/c9b10c8f-2c6a-4f74-b35f-fbd2e720c66a">
+
+<img width="907" alt="SCHEMA" src="https://github.com/Mirabordem/InsideOut/assets/130639536/ee22e1d2-d7e6-4997-a9da-241287248cfb">
 
 ## FEATURE PRIORITY:
   * Posts
