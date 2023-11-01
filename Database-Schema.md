@@ -1,4 +1,6 @@
-<img width="966" alt="final-schema" src="https://github.com/Mirabordem/InsideOut/assets/130639536/8c374252-3507-4148-a1ec-d0acff80c545">
+
+<img width="922" alt="Screenshot 2023-11-01 at 12 28 59 PM" src="https://github.com/Mirabordem/InsideOut/assets/130639536/1918e88d-7171-43b4-9daf-3f68afea4df1">
+
 
 
 ## FEATURE PRIORITY:
