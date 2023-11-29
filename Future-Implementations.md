@@ -1,7 +1,5 @@
-## 1. Future Features
-  -  Likes
+## 1. Likes
  
+## 2. User Profile
 
-## 2. Bonus Features
-  -  User Profile
  
