@@ -2,7 +2,7 @@
 As an unregistered and unauthorized user when I navigate to the homepage I want to be able to sign up for the website via a sign-up form.
 I will see two buttons at the top to log in and sign up.
 
-# Users
+# USERS
 
 ## Sign Up
  * When I'm on the /signup page:
@@ -38,7 +38,7 @@ As a logged in user, I want to log out via an easy to find log out button on the
    * I can log out of my account and be redirected to a home page.
    * So that I can easily log out to keep my information secure.
 
-# Posts
+# POSTS
 ## Creating Posts
 As a logged in user, I want to be able to create a post.
 
@@ -67,7 +67,7 @@ As a logged in user, I want to be able to delete my posts by clicking a Delete b
  * When I'm on the /posts, /posts/:id, or /users/:id/posts pages:
    * I can click Delete button to permanently delete a post I have posted.
 
-# Collections
+# COLLECTIONS
 
 ## Creating Collections
 As a logged in user, I want to be able to create and post a collection.
@@ -95,7 +95,7 @@ As a logged in user, I want to be able to delete my collections by clicking a De
  * When I'm on the /collections, /collections/:id, or /users/:id/collections pages:
    * I can click Delete button to permanently delete a collection I have posted.
 
-# Comments
+# COMMENTS
 
 ## Creating Comments
 As a logged in user, I want to be able to create and post a comment.
