@@ -95,3 +95,27 @@ As a logged in user, I want to be able to delete my collections by clicking a De
  * When I'm on the /collections, /collections/:id, or /users/:id/collections pages:
    * I can click Delete button to permanently delete a collection I have posted.
 
+# Comments
+
+## Creating Comments
+As a logged in user, I want to be able to create and post a comment.
+ * When I'm on the /posts/:id page:
+   * I can post a new comment.
+
+## Viewing Comments
+As a logged in user, I want to be able to view all comments.
+ * When I'm on the /posts/:id page:
+   * I can view my comment.
+   * I can view all comments posted for this post.
+
+## Updating Comments
+As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with these comments.
+ * When I'm on the /posts/:id pages:
+   * I can click "Edit" to make permanent changes in the comments I have posted.
+   * So that I can fix any errors I make in my comments.
+
+## Deleting Comment
+As a logged in user, I want to be able to delete my comment by clicking a Delete button associated with these comments. 
+ * When I'm on the /posts/:id pages:
+   * I can click Delete button to permanently delete a comment I have posted.
+
